@@ -10,6 +10,13 @@ _autosave-*
 # KiCad local settings (machine-specific)
 *.kicad_prl
 
+# Local editor history
+.history/
+
 # OS files
 .DS_Store
 Thumbs.db
+
+# Production output files
+production_files/
+production_files_panel/

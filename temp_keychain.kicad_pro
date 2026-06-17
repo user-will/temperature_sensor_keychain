@@ -195,6 +195,7 @@
       ],
       "track_widths": [
         0.0,
+        0.3,
         0.4
       ],
       "tuning_pattern_settings": {
@@ -522,7 +523,7 @@
     "last_paths": {
       "idf": "",
       "netlist": "",
-      "plot": "",
+      "plot": "production_files/",
       "specctra_dsn": "",
       "vrml": ""
     },
@@ -646,7 +647,7 @@
         "uuid": "017cb7ce-bc56-400a-a937-816753098d0c"
       }
     ],
-    "used_designators": "SW3",
+    "used_designators": "B1,C4-5,SW2",
     "variants": []
   },
   "sheets": [
